@@ -39,30 +39,6 @@ I enjoy building complete web and mobile systems, from database design to secure
 - Designed database schemas and implemented CRUD operations for projects, tasks and milestones
 - Built role-based admin and client dashboards with secure access and Supabase authentication
 
----
-
-## Featured Projects
-
-### Clinic Management System
-`React.js` `Node.js` `Express.js` `MongoDB` `JWT`
-
-- Full-stack system with role-based access for Patients, Doctors, Schedulers and Receptionists
-- Complete appointment lifecycle: requests, approvals, medical reports, dynamic billing, payment tracking and PDF downloads
-- RESTful APIs and responsive dashboards with real-time updates and robust error handling
-
-### Git Score: GitHub Analyzer
-`React.js` `Node.js` `Express.js` `MongoDB` `GitHub API` `Google Gemini AI` `JWT`
-
-- Analytics platform that scores developer profiles (0–100) on repositories, activity, stars and consistency
-- Uses the GitHub REST API for real-time data and Gemini AI for insights, role classification and suggestions
-- JWT and bcrypt authentication, saved and liked profiles, personalized dashboard and leaderboards
-
-### EasyTrack: AI-Enhanced Project Management System
-`Flutter` `Dart` `MongoDB` `Google Gemini AI` `REST APIs` `JWT`
-
-- Manages projects, tasks, milestones and comments
-- REST APIs built with Dart Shelf and MongoDB, secured with JWT-based access control
-- Team collaboration, shared project workflows and a Gemini-powered AI assistant
 
 ---
 
