@@ -1,77 +1,83 @@
-# 👋 Hey there, I'm Tanish Chavan 🚀
+# Tanish Chavan
 
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;BSc+Computer+Science+Student;Backend+Focused+Developer;Problem+Solver+%26+Builder" alt="Typing SVG" />
-</div>
+**Full Stack Developer | Computer Science Undergraduate**
+Navi Mumbai, India
 
-<div align="center">
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-three-zeta-x2h9wbi2pr.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tanish-chavan-6733ab337/)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tanishchavan06@gmail.com)
-
-</div>
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://portfolio-three-zeta-x2h9wbi2pr.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tanish-chavan-6733ab337/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:tanishchavan06@gmail.com)
 
 ---
 
-## 🧠 About Me
+## About Me
 
-🎓 BSc **Computer Science student**  
-💻 **Full Stack Developer (MERN Stack)**  
-🔐 Strong in **Backend, REST APIs & Authentication**  
-⚡ Passionate about **scalable real-world applications**  
-🧩 Focused on **clean architecture & production-ready systems**  
-
-I enjoy building complete systems — from database design to secure API development and responsive frontend.
+I am a Computer Science undergraduate specializing in full stack development, with experience building web and mobile applications. I work across the stack, from database design and secure REST APIs to responsive user interfaces, with a focus on scalable, user-centric software.
 
 ---
 
-## 🛠️ Tech Stack
+## Experience
 
-### 💻 Programming Languages
-![JavaScript](https://img.shields.io/badge/JavaScript-F0DB4F?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
+**Software Development Intern, INFINITECHIND LLP**
+- Contributed to a live CRM application as a Full Stack Developer using Next.js and PostgreSQL.
+- Developed responsive UI components, backend functionality and API integrations.
+- Managed database operations, debugging and performance improvements.
 
----
-
-### 🌐 Web Development
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb)
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=jsonwebtokens)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
----
-### ☁️ Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)
+**Software Developer Intern, Garunacdx Software Solutions LLP**
+- Developed a client project tracking portal using Next.js (App Router) and Supabase.
+- Designed database schemas and implemented CRUD operations for projects, tasks and milestones.
+- Built role-based admin and client dashboards with Supabase authentication.
 
 ---
 
-## 🧩 Core Strengths
-- Full Stack Web Development  
-- REST API Design & Backend Architecture  
-- Authentication & Security (JWT)  
-- Scalable System Design  
-- Clean Code & Project Structure  
+## Featured Projects
 
+### Clinic Management System
+A full stack system with role-based access for patients, doctors, schedulers and receptionists.
+- Covers the appointment lifecycle: requests, approvals, medical reports, dynamic billing, payment tracking and PDF downloads.
+- Provides RESTful APIs, responsive dashboards with real-time updates and robust error handling.
+
+**Stack:** React.js, Node.js, Express.js, MongoDB, JWT
+
+### Git Score: GitHub Analyzer
+An analytics platform that scores developer profiles from 0 to 100 based on repositories, activity, stars and consistency.
+- Uses the GitHub REST API for real-time data and Google Gemini AI for insights, role classification and improvement suggestions.
+- Includes JWT and bcrypt authentication, saved and liked profiles, a personalized dashboard and leaderboards.
+
+**Stack:** React.js, Node.js, Express.js, MongoDB, GitHub API, Google Gemini AI
+
+### EasyTrack: AI-Enhanced Project Management System
+A project management application for projects, tasks, milestones and comments.
+- Provides REST APIs built with Dart Shelf, with JWT-based access control.
+- Supports team collaboration, shared workflows and an AI assistant powered by Google Gemini.
+
+**Stack:** Flutter, Dart, MongoDB, Google Gemini AI, JWT
 
 ---
 
-## 📚 Education
-🎓 **BSc Computer Science**  
-_Current Student_
+## Technical Skills
+
+| Area | Technologies |
+|---|---|
+| **Languages** | JavaScript, Python, Java, Dart |
+| **Frontend and Mobile** | React.js, Next.js, Flutter, HTML, CSS, Tailwind CSS |
+| **Backend** | Node.js, Express.js, Java Servlets, JSP, RESTful APIs |
+| **Databases** | MongoDB, MySQL, PostgreSQL, Supabase |
+| **Tools and Platforms** | Git, GitHub, Postman, VS Code, Vercel, Render |
 
 ---
 
-## 📬 Let’s Connect
-💡 Always open to collaboration, learning, and building impactful tech.
+## Education
 
-📧 Email: `tanishchavan06@gmail.com`  
-🌐 Portfolio: https://portfolio-three-zeta-x2h9wbi2pr.vercel.app/  
+**Bachelor of Science in Computer Science** (2024 to 2027)
+Pillai College of Arts, Commerce and Science, Panvel
+CGPA: 9.63/10 (Semester 5)
+
+**Higher Secondary Certificate, Science** (2023 to 2024)
+Citizen Education Society, Uran
+Percentage: 82.83%
 
 ---
 
-⭐ If you like my work, consider starring my repositories!
+## Let's Connect
+
+I am open to collaboration and software development opportunities. Reach me at [tanishchavan06@gmail.com](mailto:tanishchavan06@gmail.com).
